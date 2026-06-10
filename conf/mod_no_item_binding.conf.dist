@@ -1,0 +1,9 @@
+[worldserver]
+
+########################################
+# mod-no-item-binding
+########################################
+
+# Enable/disable the module.
+# Default: 1 (enabled)
+NoItemBinding.Enable = 1

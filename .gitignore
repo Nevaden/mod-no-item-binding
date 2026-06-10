@@ -1,0 +1,21 @@
+# Internal notes — never committed
+CLAUDE.md
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE/editor directories
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build artifacts
+*.o
+*.a
+*.lib
+*.dll
+*.exp
+*.pdb
